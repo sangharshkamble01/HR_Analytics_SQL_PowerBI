@@ -1,7 +1,7 @@
 HR Analytics: SQL and Power BI Project
 An end-to-end HR analytics project. A MySQL database answers 62 business questions about workforce, salary and project allocation, and a 3-page Power BI dashboard presents the results.
 Tools: MySQL · SQL (joins, CTEs, window functions, views, stored procedures, triggers, transactions) · Power BI
-________________________________________
+
 Business Problem
 An HR manager wants clear answers to questions such as:
 •	Which departments cost the most, and where is pay uneven?
