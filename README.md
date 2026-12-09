@@ -76,9 +76,9 @@ Three pages built on the same database:
 2. **Employee Compensation Analysis**
 3. **Project Resource and Utilization**
 
-![Page 1](page1.png)
-![Page 2](page2.png)
-![Page 3](page3.png)
+![Page 1](page%201.png)
+![Page 2](page%202.png)
+![Page 3](page%203.png)
 
 File: [`HR_ANALYTICS.pbix`](HR_ANALYTICS.pbix)
 
